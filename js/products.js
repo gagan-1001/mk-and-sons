@@ -3,7 +3,7 @@
 // Update these shop settings before publishing. Use international digits for
 // WhatsApp, including the country code (91 for India), without a plus sign.
 const STORE = {
-  whatsappNumber: "",
+  whatsappNumber: "9888284249",
   upiId: "",
   upiQrImage: "",
 };
